@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penjendru Varun - Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- html2pdf.js for high-quality PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Top Controls -->
+    <div class="controls">
+        <button class="download-btn" onclick="generatePDF()">
+            <i class="fas fa-file-pdf"></i> Download as PDF
+        </button>
+    </div>
+
+    <!-- Resume Page Container -->
+    <div id="resume-element" class="resume-page">
+        <!-- Header -->
+        <header>
+            <h1 class="name">PENJENDRU VARUN</h1>
+            <p class="role">Full Stack Developer & UI/UX Designer</p>
+            <div class="contact-info">
+                <span class="contact-item">
+                    <i class="fas fa-location-dot"></i> Chennai, Tamil Nadu
+                </span>
+                <span class="contact-item">
+                    <i class="fas fa-envelope"></i> <a href="mailto:penjcs127@rmkcet.ac.in">penjcs127@rmkcet.ac.in</a>
+                </span>
+                <span class="contact-item">
+                    <i class="fas fa-phone"></i> +91 8838149983
+                </span>
+                <span class="contact-item">
+                    <i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/penjendruvarun" target="_blank">linkedin.com/in/penjendruvarun</a>
+                </span>
+                <span class="contact-item">
+                    <i class="fab fa-github"></i> <a href="https://github.com/penjendru01varun" target="_blank">github.com/penjendru01varun</a>
+                </span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left Column -->
+            <div class="left-column">
+                <!-- Objective -->
+                <section>
+                    <h2>Objective</h2>
+                    <p class="description">
+                        Results-driven Full-Stack Developer and UI/UX Designer with expertise in AI integration, seeking to leverage technical and design skills to build scalable, high-performance applications. Adept at developing end-to-end solutions with a strong focus on collaborative innovation, intuitive user experiences, and delivering business impact in a fast-paced environment.
+                    </p>
+                </section>
+
+                <!-- Internship -->
+                <section>
+                    <h2>Internship</h2>
+                    <div class="project-item">
+                        <h3>UI/UX Designer</h3>
+                        <div class="item-header">
+                            <span class="company">APPRO-TECH R&D SOLUTION</span>
+                            <span class="date">June 2025 – July 2025</span>
+                        </div>
+                        <ul>
+                            <li>Designed Figma-based UI/UX prototypes covering 7+ screens for a food delivery application</li>
+                            <li>Created 6+ end-to-end user flows including authentication, categories, cart, and checkout</li>
+                            <li>Implemented 15+ interactive UI elements and animations to enhance user engagement</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Projects -->
+                <section>
+                    <h2>Projects</h2>
+                    
+                    <div class="project-item">
+                        <h3>CashPulse <a href="https://cashpulse.vercel.app" class="project-link" target="_blank">| cashpulse.vercel.app</a></h3>
+                        <ul>
+                            <li>Engineered full-stack application using React, Node.js, and MongoDB Atlas for scalable financial data processing</li>
+                            <li>Developed AI financial chatbot integrating Claude Sonnet 4.5 and LLaMA 3.0 via OpenRouter API</li>
+                            <li>Designed Excel upload feature to automate financial forecasting and data-driven recommendations</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-item">
+                        <h3>RailGuard 5000 <a href="https://multiagent-platform.vercel.app" class="project-link" target="_blank">| multiagent-platform.vercel.app</a></h3>
+                        <ul>
+                            <li>Engineered 50 specialized AI agents across sensor, diagnostics, cognition, action, and network layers</li>
+                            <li>Implemented Triple-Gate Validation requiring three agents to unanimously approve alerts</li>
+                            <li>Achieved 92% derailment risk prediction via digital twin simulations, detecting a 0.19mm axle crack</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-item">
+                        <h3>PhantomGuard AI <a href="https://cyberknights-ai.vercel.app" class="project-link" target="_blank">| cyberknights-ai.vercel.app</a></h3>
+                        <ul>
+                            <li>Developed three specialized AI agents: Inventory Agent, Risk Agent, and Propagation Agent</li>
+                            <li>Built full-stack application with real-time dashboards displaying stock accuracy and cascading risk</li>
+                            <li>Enabled proactive early warning system before disruptions impact manufacturing operations</li>
+                        </ul>
+                    </div>
+
+
+                </section>
+            </div>
+
+            <!-- Right Column -->
+            <div class="right-column">
+                <!-- Education -->
+                <section>
+                    <h2>Education</h2>
+                    <div class="edu-item">
+                        <div class="edu-title">B.E CSE (Honours in Data Science)</div>
+                        <div class="item-header">
+                            <span class="institute">R.M.K College of Engineering and Technology</span>
+                            <span class="date">2023 – 2027</span>
+                        </div>
+                        <div class="edu-detail">CGPA: 8.18</div>
+                    </div>
+
+                    <div class="edu-item" style="margin-top: 10px;">
+                        <div class="edu-title">HSC</div>
+                        <div class="item-header">
+                            <span class="institute">Velammal Group of Schools</span>
+                            <span class="date">2021 – 2023</span>
+                        </div>
+                        <div class="edu-detail">Percentage: 84%</div>
+                    </div>
+
+                    <div class="edu-item" style="margin-top: 10px;">
+                        <div class="edu-title">SSC</div>
+                        <div class="item-header">
+                            <span class="institute">Narayana Group of Schools</span>
+                            <span class="date">2012 – 2021</span>
+                        </div>
+                        <div class="edu-detail">Percentage: 74.6%</div>
+                    </div>
+                </section>
+
+                <!-- Skills -->
+                <section>
+                    <h2>Skills</h2>
+                    <div class="skills-container">
+                        <div class="skills-group"><strong>Languages:</strong> <span class="skills-text">Java, C++</span></div>
+                        <div class="skills-group"><strong>Frontend:</strong> <span class="skills-text">React, Next.js, HTML5, CSS3</span></div>
+                        <div class="skills-group"><strong>Backend:</strong> <span class="skills-text">Node.js, FastAPI</span></div>
+                        <div class="skills-group"><strong>Databases:</strong> <span class="skills-text">MongoDB, Supabase</span></div>
+                        <div class="skills-group"><strong>Developer Tools:</strong> <span class="skills-text">Git, VS Code, Vercel, Netlify</span></div>
+                        <div class="skills-group"><strong>AI Tools:</strong> <span class="skills-text">Claude Code, Gemini, DeepSeek, Replit</span></div>
+                    </div>
+                </section>
+
+                <!-- Certifications -->
+                <section>
+                    <h2>Certification</h2>
+                    <ul>
+                        <li>Introduction to IoT – NPTEL</li>
+                        <li>Young Professional – TCS iON Career Edge</li>
+                        <li>Claude Code in Action – Anthropic</li>
+                        <li>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate – Oracle</li>
+                        <li>Introduction to MongoDB – MongoDB</li>
+                        <li>Microsoft Copilot: The Art of Prompt Writing – Microsoft</li>
+                    </ul>
+                </section>
+
+                <!-- Achievements -->
+                <section>
+                    <h2>Achievements</h2>
+                    <ul>
+                        <li>Rank 98 – Codequest #28 Coding Challenge, Naukri Campus (431 participants)</li>
+                        <li>Participant – Byte Quest: AI Vibe Coding Challenge 2026, 24-hour Hackathon, Ramdeobaba University</li>
+                        <li>Participant – Google Agentathon (GDG Hyderabad)</li>
+                        <li>1st Place – Maths Club, RMKCET</li>
+                        <li>2nd Place – Quiz Competition, RMKCET</li>
+                    </ul>
+                </section>
+
+
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function generatePDF() {
+            // Native print is the most reliable way to get a searchable, high-quality A4 PDF
+            window.print();
+        }
+    </script>
+</body>
+</html>

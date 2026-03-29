@@ -1,0 +1,311 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #111111;
+    --secondary-color: #555555;
+    --accent-color: #0366d6;
+    --border-color: #e0e0e0;
+    --bg-color: #f8f9fa;
+    --page-bg: #ffffff;
+    --text-main: #111111;
+    --text-muted: #666666;
+    --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-heading: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: var(--font-main);
+    color: var(--text-main);
+    line-height: 1.35;
+    font-size: 10.5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Control Panel for Download Button */
+.controls {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+    z-index: 100;
+}
+
+.download-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+}
+
+.download-btn:hover {
+    background: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.download-btn i {
+    font-size: 16px;
+}
+
+/* A4 Page Container */
+.resume-page {
+    width: 210mm;
+    height: 297mm;
+    background: var(--page-bg);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.05);
+    padding: 12mm 15mm;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.name {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 2px;
+    color: var(--primary-color);
+}
+
+.role {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--secondary-color);
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 10px;
+    color: var(--text-muted);
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.contact-item i {
+    color: var(--primary-color);
+    font-size: 12px;
+    width: 14px;
+    text-align: center;
+}
+
+.contact-item a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.contact-item a:hover {
+    color: var(--accent-color);
+}
+
+/* Main Layout Grid */
+.main-content {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    gap: 30px;
+    flex-grow: 1;
+    position: relative;
+}
+
+/* Vertical Divider */
+.main-content::after {
+    content: "";
+    position: absolute;
+    left: calc(45% + 15px);
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: var(--border-color);
+}
+
+/* Section Styles */
+section {
+    margin-bottom: 14px;
+}
+
+h2 {
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--primary-color);
+    border-bottom: 2px solid #333;
+    padding-bottom: 3px;
+    margin-bottom: 8px;
+    display: inline-block;
+}
+
+.section-container h2 {
+    display: block;
+    width: 100%;
+}
+
+h3 {
+    font-size: 12.5px;
+    font-weight: 700;
+    margin-bottom: 3px;
+    color: var(--primary-color);
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 4px;
+}
+
+.company, .institute {
+    font-weight: 600;
+    font-size: 11px;
+    color: #222;
+}
+
+.date {
+    font-style: italic;
+    font-size: 10px;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.project-link {
+    font-size: 10px;
+    font-weight: normal;
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+.description {
+    font-size: 10.5px;
+    color: #222;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+ul {
+    list-style: none;
+    margin-top: 5px;
+}
+
+li {
+    position: relative;
+    padding-left: 15px;
+    margin-bottom: 4px;
+    font-size: 10.5px;
+    line-height: 1.45;
+}
+
+li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Skills Layout */
+.skills-group {
+    margin-bottom: 8px;
+}
+
+.skills-group strong {
+    font-size: 11px;
+    font-weight: 700;
+    color: #111;
+}
+
+.skills-text {
+    font-size: 10.5px;
+    color: #333;
+}
+
+/* Education Info */
+.edu-title {
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.edu-detail {
+    font-size: 10.5px;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+/* Print Optimization for High-Quality PDF Output */
+@media print {
+    @page {
+        size: A4;
+        margin: 0;
+    }
+    
+    body {
+        padding: 0;
+        margin: 0;
+        background: white;
+        /* Force background colors and images in PDFs */
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .controls {
+        display: none !important;
+    }
+
+    .resume-page {
+        box-shadow: none;
+        margin: 0 auto;
+        width: 210mm;
+        height: 297mm;
+        padding: 10mm 15mm;
+        /* Ensure the page breaks correctly */
+        page-break-after: always;
+    }
+
+    .main-content::after {
+        background: var(--border-color) !important;
+    }
+}
